@@ -15,9 +15,8 @@
   h1 { font-size:34px; font-weight:900; letter-spacing:-.02em; margin:0; text-align:center; }
   .sub { text-align:center; color:var(--muted); margin:8px 0 6px; font-size:15px; }
   .disc { text-align:center; color:var(--muted); margin:0 0 18px; font-size:12.5px; }
-  .sites { display:flex; justify-content:center; flex-wrap:wrap; gap:8px; margin:10px 0 12px; }   /* 2026-12-12 사용자: 샵 페이지에 미국 · 한국 웹사이트 연결 */
-  .sites a { text-decoration:none; color:var(--ink); background:#fff; font-weight:600; font-size:13.5px; padding:8px 14px; border-radius:999px; box-shadow:0 1px 6px rgba(60,40,30,.08), 0 0 0 1px rgba(60,40,30,.06); }
-  .sites a b { color:var(--rose); font-weight:800; margin-right:6px; }
+  .sites { display:flex; justify-content:center; flex-wrap:wrap; gap:8px; margin:12px 0 10px; }   /* 2026-12-12 사용자: 샵 페이지에 미국 · 한국 웹사이트 연결 */
+  .sites a { text-decoration:none; color:var(--ink); background:#fff; font-weight:800; font-size:14px; letter-spacing:.06em; min-width:64px; text-align:center; padding:8px 16px; border-radius:999px; box-shadow:0 1px 6px rgba(60,40,30,.08), 0 0 0 1px rgba(60,40,30,.06); }   /* 2026-12-12 사용자: 주소는 숨기고 US · KR만 */
   .search { display:flex; gap:8px; margin:0 0 20px; position:sticky; top:12px; z-index:5; }
   .search input { flex:1; font:inherit; font-size:16px; padding:15px 22px; border-radius:999px; border:0; background:#fff; box-shadow:0 2px 14px rgba(60,40,30,.10), 0 0 0 1px rgba(60,40,30,.06); }
   .search input:focus { outline:none; box-shadow:0 2px 14px rgba(60,40,30,.10), 0 0 0 1.5px var(--rose); }
@@ -47,8 +46,8 @@
 <body>
 <div class="wrap">
   <h1>Shop @shadesagebeauty</h1>
+  <nav class="sites" aria-label="ShadeSage websites"><a href="https://shadesagebeauty.com/" title="ShadeSage US — shadesagebeauty.com">US</a><a href="https://shadesage.kr/" hreflang="ko" title="ShadeSage Korea — shadesage.kr">KR</a></nav>
   <p class="sub">Find the video number from the caption.</p>
-  <nav class="sites" aria-label="ShadeSage websites"><a href="https://shadesagebeauty.com/"><b>US</b>shadesagebeauty.com</a><a href="https://shadesage.kr/" hreflang="ko"><b>KR</b>shadesage.kr</a></nav>
   <p class="disc">As an Amazon Associate I earn from qualifying purchases.</p>
   <div class="search"><input id="q" inputmode="search" placeholder="Video No. (e.g. 04) or shade" aria-label="Search by video number or shade"></div>
   
